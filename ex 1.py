@@ -119,4 +119,4 @@ print(filmes_com_a)
 filtro_6_4 = ~df['directors'].str.contains("Steven Spielberg", na=False)
 filmes_sem_spielberg = df[filtro_6_4][['name', 'year', 'directors']]
 print("Filmes que não foram dirigidos por Steven Spielberg:")
-print(filmes_sem_spielberg)
+print(filmes_sem_spielberg) 
